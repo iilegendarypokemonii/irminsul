@@ -87,8 +87,8 @@ pub enum ConnectionPacket {
 
 #[repr(u16)]
 enum CommandId {
-    AvatarDataNotify = 20143,
-    PlayerStoreNotify = 20892,
+    AvatarDataNotify = 3249,
+    PlayerStoreNotify = 28546,
 }
 
 /// Game command header.
